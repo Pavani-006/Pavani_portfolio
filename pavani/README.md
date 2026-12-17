@@ -2,6 +2,8 @@
 
 Personal portfolio built with React, Vite, Tailwind CSS, GSAP, Framer Motion, and Spline.
 
+**Live Demo:** https://pavani-portfolio-nya6.vercel.app/
+
 ## Requirements
 
 - Node.js `20.19+` or `22.12+`
