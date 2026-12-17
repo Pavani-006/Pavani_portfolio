@@ -6,13 +6,11 @@ const education = [
     institution: 'Birla Institute of Technology and Science, Pilani',
     program: 'Bachelor of Science',
     period: '2024 – 2028',
-    result: 'CGPA: 7.33',
   },
   {
     institution: 'SR Junior College',
     program: 'Class XII · State Board',
     period: '2022 – 2024',
-    result: 'Percentage: 61.1%',
   },
 ];
 
@@ -33,7 +31,9 @@ export default function Education() {
               </div>
               <h3 className="text-xl font-semibold">{item.institution}</h3>
               <p className="mt-2 text-slate-600">{item.program}</p>
-              <p className="mt-5 text-sm font-medium text-slate-500">{item.result}</p>
+              {item.result && (
+                <p className="mt-5 text-sm font-medium text-slate-500">{item.result}</p>
+              )}
             </article>
           ))}
         </div>
